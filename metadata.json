@@ -1,0 +1,6 @@
+{
+  "name": "Vehicle Service Center Management System",
+  "description": "Enterprise Vehicle Service Center Management System featuring role-based authentication, real-time analytics dashboard, and robust SaaS architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

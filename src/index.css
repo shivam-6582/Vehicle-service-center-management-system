@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --color-brand-blue: #287094;
+  --color-brand-blue-hover: #023246;
+  --color-dark-navy: #023246;
+  --color-app-bg: #F6F6F6;
+  --color-border-neutral: #D4D4CE;
+}
+
+@layer base {
+  :root {
+    --bg-main: #F6F6F6;
+    --bg-card: #FFFFFF;
+    --bg-sidebar: #FFFFFF;
+    --bg-navbar: #FFFFFF;
+    --border-subtle: #D4D4CE;
+    --text-primary: #023246;
+    --text-secondary: #287094;
+    --primary: #287094;
+    --primary-hover: #023246;
+  }
+
+  * {
+    border-color: #D4D4CE;
+  }
+
+  body {
+    background-color: #F6F6F6;
+    color: #023246;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D4D4CE;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #287094;
+}
+
+/* Typography Utility Classes based on prompt requirements */
+.text-h1 {
+  font-size: 40px;
+  line-height: 48px;
+  font-weight: 700;
+  color: #023246;
+  letter-spacing: -0.02em;
+}
+
+.text-h2 {
+  font-size: 32px;
+  line-height: 38px;
+  font-weight: 700;
+  color: #023246;
+  letter-spacing: -0.015em;
+}
+
+.text-h3 {
+  font-size: 24px;
+  line-height: 30px;
+  font-weight: 600;
+  color: #023246;
+  letter-spacing: -0.01em;
+}
+
+.text-subtitle {
+  font-size: 18px;
+  line-height: 26px;
+  font-weight: 500;
+  color: #287094;
+}
+
+.text-body {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  color: #023246;
+}
+
+.text-caption {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  color: #287094;
+}
+
+.text-btn {
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 500;
+}
+
